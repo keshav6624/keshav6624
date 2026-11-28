@@ -54,9 +54,6 @@ Whether I'm developing an application, building a machine learning model, or exp
 
 I'm open to collaborations, open-source contributions, internships, and opportunities in Software Engineering, Data Science, and Machine Learning.
 
-- 🌐 **Portfolio:** [builtbykeshav.qzz.io](https://builtbykeshav.qzz.io)
-- 💼 **LinkedIn:** [Keshav Kumar](https://www.linkedin.com/in/keshav-kumar06)
-- 💻 **GitHub:** [@keshav6624](https://github.com/keshav6624)
 
 ---
 
